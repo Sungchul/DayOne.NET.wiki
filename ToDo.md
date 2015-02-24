@@ -1,0 +1,1 @@
+* Installer에 .NET Framwork 함께 설치되도록 추가
