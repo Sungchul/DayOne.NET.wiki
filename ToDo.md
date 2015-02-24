@@ -1,1 +1,1 @@
-* Installer에 .NET Framwork 함께 설치되도록 추가
+* Installer에 .NET Framework 함께 설치되도록 추가
